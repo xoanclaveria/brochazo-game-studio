@@ -3,26 +3,153 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="with=device-witch, initial-scale=1.0">
 
-    <title>Brochazo Game Studio</title>
+    <!-- Adaptación para dispositivos móviles -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Información de la página-->
+    <meta name="description" content="Brochazo Game Studio: un equipo creativo que desarrolla mundos, personajes e historias para videojuegos.">
+    <title>Brochazo Game Studio | Desarrollo de Videojuegos</title>
 
     <!-- Nuestra hoja de estilos -->
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-    <header>
+    <!-- Encabezado de la página y navegación -->
+    <header class="site-header">
+        <a href="#inicio" class="logo">
+            Brochazo<span> Game Studio</span>
+        </a>
+       
+        <nav class="main-nav" aria-label="Navegación principal">
+            <ul>
+                <!-- Enlaces de navegación por la web -->
+                <li><a href="#estudio">El estudio</a></li>
+                <li><a href="#equipo">El equipo</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
         <h1>Brochazo Game Studio</h1>
     </header>
 
+    <!-- Contenido principal -->
     <main>
-        <h2>Welcome to Brochazo.</h2>
-        <p>Creative minds. Unconventional ideas.</p>
+        <!-- Presentación -->
+        <section id="inicio" class="hero">
+            <p class="hero-label">ESTUDIO CREATIVO INDEPENDIENTE</p>
+
+            <h1>
+                Historias para imaginar. <br>
+                Arte para vivir.
+            </h1>
+
+            <p class="hero-description">
+                Somos Brochazo Game Studio.
+                Un equipo de mentes creativas que transforma
+                arte e ideas fantásticas en experiencias.
+            </p>
+
+            <a href="#proyectos" class="button">
+                Descubre nuestros proyectos
+            </a>
+        </section>
+
+         <!-- Sobre el estudio -->
+        <section id="estudio" class="about">
+          <p class="section-label">QUIÉNES SOMOS</p>
+
+          <h2>Un mundo de brochazos por explorar.</h2>
+
+          <p>
+            Brochazo Game Studio es un espacio de creación
+            donde se unen el arte, la tecnología y la narrativa.
+            Trabajamos juntos para dar vida a personajes,
+            historias y mundos propios.
+          </p>
+
+        </section>
+
+        <!-- Sobre el equipo -->
+        <section id="equipo" class="team">
+            <p class="section-label">LAS PERSONAS DETRÁS DE LAS IDEAS</p>
+
+            <h2>Conoce al equipo.</h2>
+
+            <!-- Grid de miembros del equipo -->
+            <div class="team-grid">
+                <article class="team-member">
+                    <h3>Xoán</h3>
+                    <p>Programación y narrativa.</p>
+                    <a href="team/xoan/index.html">Ver perfil</a>
+                </article>
+
+                <article class="team-member">
+                    <h3>Ana</h3>
+                    <p>Diseño e ilustración.</p>
+                    <a href="team/ana/index.html">Ver perfil</a>
+                </article>
+
+                <article class="team-member">
+                    <h3>Candela</h3>
+                    <p>Arte e ilustración.</p>
+                    <a href="team/candela/index.html">Ver perfil</a>
+                </article>
+
+                <article class="team-member">
+                    <h3>Alex</h3>
+                    <p>Modelado 3D.</p>
+                    <a href="team/alex/index.html">Ver perfil</a>
+                </article>
+
+                <article class="team-member">
+                    <h3>Gabriel</h3>
+                    <p>Modelado 3D, rigging y animación.</p>
+                    <a href="team/gabri/index.html">Ver perfil</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Proyectos -->
+        <section id="proyectos" class="projects">
+            <p class="section-label">LO QUE ESTAMOS CREANDO</p>
+
+            <h2>Nuestro proyectos.</h2>
+            <!-- Little Somi -->
+            <p>
+                Un mundo oscurecido es coloreado por un niño,
+                que descubre su nueva pasión por la pintura
+                de mano de misteriosos personajes.
+            </p>
+            <p class="coming-soon">Próximamente...</p>
+
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="contacto">
+            <p class="section-label">HABLEMOS</p>
+
+            <h2>¿Creamos algo juntos?</h2>
+
+            <p>
+                Estamos abiertos a nuevas ideas,
+                colaboraciones, aventuras creativas
+                y cualquier oportunidad laboral.
+            </p>
+
+        </section>
+
     </main>
 
-    <footer>
+    <!-- Pie de página -->
+    <footer class="site-footer">
         <p>© Brochazo Game Studio</p>
+
+        <p>Historias para imaginar. Mundos para vivir. Juegos para compartir.</p>
     </footer>
 
     <!-- Acceso al archivo JavaScript -->
