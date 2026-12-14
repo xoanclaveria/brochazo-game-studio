@@ -1,0 +1,324 @@
+/*  ========================================
+    1. VARIABLES Y CONFIGURACIÓN GENERAL
+    ======================================== */
+
+/* Variables de color y tipografía */
+:root {
+    --color-purple: #6426a8;
+    --color-lavender: #c6a5e8;
+    --color-green: #c4f05a;
+    --color-background: #17131d;
+    --color-surface: #241d2c;
+    --color-text: #f5f1f8;
+    --color-muted: #b9b0c2;
+
+    --font-main: 'Poppins', sans-serif;
+}
+
+/* Eliminamos márgenes y rellenos predeterminados */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Comportamiento general de la página */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+/*  ========================================
+    2. CABECERA Y NAVEGACIÓN
+    ======================================== */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 24px 8%;
+
+    background-color: var(--color-background);
+}
+
+.logo{
+    color: var(--color-text);
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--color-green);
+}
+
+.main-nav ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.main-nav a {
+    position: relative;
+
+    color: var(--color-text);
+    text-decoration: none;
+
+    transition: color 0.3s;
+}
+
+.main-nav a::after {
+    content: "";
+
+    position:absolute;
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+    height: 2px;
+
+    background-color: var(--color-green);
+
+    transition: width 0.3s;
+}
+
+.main-nav a:hover {
+    color: var(--color-green);
+}
+
+.main-nav a:hover::after {
+    width: 100%;
+}
+
+/*  ========================================
+    3. PRESENTACIÓN PRINCIPAL
+    ======================================== */
+
+.hero {
+    min-height: 80vh;
+
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+
+    gap: 50px;
+
+    padding: 100px 8%;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-visual img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+}
+
+.hero-label,
+.section-label {
+    color: var(--color-green);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 1.1;
+    margin: 25px 0;
+    max-width: 900px;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin-bottom: 35px;
+    color: var(--color-muted);
+}
+
+.button {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    background-color: var(--color-green);
+    color: var(--color-background);
+
+    text-decoration:none;
+    font-weight: 700;
+    border-radius: 6px;
+
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+    background-color: var(--color-lavender);
+}
+
+/* ========================================
+    4. SECCIÓNES GENERALES
+    ======================================== */
+
+.about,
+.team,
+.projects,
+.contact {
+    padding: 100px 12%;
+}
+
+.about h2,
+.team h2,
+.projects h2,
+.contact h2 {
+    font-size: 2.5rem;
+    margin: 15px 0 25px;
+}
+
+.about > p:last-child,
+.projects > p,
+.contact > p {
+    max-width: 700px;
+    color: var(--color-muted);
+}
+
+/* ========================================
+    5. EQUIPO
+    ======================================== */
+
+.team {
+    background-color: var(--color-surface);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+
+    margin-top: 40px;
+}
+
+.team-member {
+    padding: 30px;
+    background-color: var(--color-background);
+    border: 1px solid #493b54;
+    border-radius: 12px;
+
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.team-member:hover {
+    transform: translateY(-6px);
+    border-color: var(--color-green);
+}
+
+.team-member h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.team-member p {
+    color: var(--color-muted);
+    margin-bottom: 20px;
+}
+
+.team-member a {
+    color: var(--color-green);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* ========================================
+    6. PROYECTOS Y CONTACTO
+    ======================================== */
+
+.projects {
+    background-color: var(--color-background);
+}
+
+.coming-soon {
+    color: var(--color-lavender);
+    font-weight: 700;
+    margin-top: 25px;
+}
+
+.contact {
+    background-color: var(--color-surface);
+}
+
+/* ========================================
+    7. PIE DE PÁGINA
+    ======================================== */
+
+.site-footer {
+    padding: 35px 12%;
+    text-align: center;
+    background-color: var(--color-background);
+    color: var(--color-muted);
+    font-size: 0.9rem;
+}
+
+.site-footer p + p {
+    margin-top: 8px;
+}
+
+/* ========================================
+    8. ADAPTACIÓN A MÓVILES
+    ======================================== */
+
+@media (max-width: 768px) {
+
+    site-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .main-nav ul {
+        flex-wrap: wrap;
+        justfy-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        min-height: 70vh;
+        padding: 80px 8%;
+    }
+
+    .hero-visual img {
+        height: 350px;
+    }
+
+    .about,
+    .team,
+    .projects,
+    .contact {
+        padding: 70px 8%;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
