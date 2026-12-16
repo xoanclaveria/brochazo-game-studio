@@ -206,40 +206,82 @@ body {
 
 .team-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
+   
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
 
     margin-top: 40px;
 }
 
+/* Tarjeta individual*/
 .team-member {
-    padding: 30px;
+    min-width: 0;
     background-color: var(--color-background);
-    border: 1px solid #493b54;
-    border-radius: 12px;
+    border-radius: 20px;
+    overflow: hidden;
 
-    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid rgba(255,255,255, 0.08);
+
+    transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
+/* Imagen de la tarjeta*/
+.team-member-image {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+}
+
+.team-member-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Animación suave de las imágenes */
+    transition: transform 0.5s ease;
+}
+
+/* Información */
+.team-member-content {
+    padding: 22px;
+    overflow-wrap: anywhere;
+}
+
+.team-member-role {
+    color: var(--color-green);
+    margin-bottom: 15px;
+}
+
+.team-member-description {
+    color: var(--color-muted);
+    margin-bottom: 20px;
+}
+
+.team-member-link {
+    display: inline-block;
+    color: var(--color-green);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Interacción */
 .team-member:hover {
     transform: translateY(-6px);
     border-color: var(--color-green);
 }
 
+.team-member:hover .team-member-image img {
+    transform: scale(1.05);
+}
+
+.team-member-link:hover {
+    color: var(--color-lavender);
+}
+
 .team-member h3 {
     font-size: 1.4rem;
     margin-bottom: 10px;
-}
-
-.team-member p {
-    color: var(--color-muted);
-    margin-bottom: 20px;
-}
-
-.team-member a {
-    color: var(--color-green);
-    text-decoration: none;
-    font-weight: 700;
+    color: var(--color-text);
 }
 
 /* ========================================
@@ -289,7 +331,7 @@ body {
 
     .main-nav ul {
         flex-wrap: wrap;
-        justfy-content: center;
+        justify-content: center;
         gap: 15px;
     }
 
